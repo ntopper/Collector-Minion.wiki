@@ -1,3 +1,8 @@
 ## Builds
-* [9.2.3 portable](https://drive.google.com/file/d/0Bzto98BxsCUkWjhMMjd1UDU1NDQ/view?usp=sharing)
-* [9.3 portable](https://drive.google.com/file/d/0Bzto98BxsCUkOEdhNTdDLUFIUHc/view?usp=sharing)
+* [9.2.3 portable](https://drive.google.com/file/d/0Bzto98BxsCUkWjhMMjd1UDU1NDQ/view?usp=sharing)    
+* [9.3 portable](https://drive.google.com/file/d/0Bzto98BxsCUkOEdhNTdDLUFIUHc/view?usp=sharing)    
+    - upgraded to opencv 2.4.11   
+    - changed webcam recorder to use XVID codec
+    - autoscore preview window can now be disabled to speed-up autoscore
+* [9.3.1 portable](https://drive.google.com/open?id=0Bzto98BxsCUkZS11ZnhkTk9aMDA)
+    - fixed issue with opencv_ffmpeg ddl file caused by changing opencv version. 
