@@ -8,8 +8,10 @@
     - autoscore preview window can now be disabled to speed-up autoscore
 * [9.3.1 portable](https://drive.google.com/open?id=0Bzto98BxsCUkZS11ZnhkTk9aMDA)
     - fixed issue with opencv_ffmpeg ddl file caused by changing opencv version. 
-
+* [9.4 portable](https://drive.google.com/file/d/0Bzto98BxsCUkU3FGSzNaZEJPRGs/view?usp=sharing)
+    - You can now make square-shaped objects
+    - new icon
+    - ![](http://i.imgur.com/xRNqEEE.webm)
 ###Minion
-* [9.2.4 portable](https://drive.google.com/open?id=0Bzto98BxsCUkYWs1T2VVamJ6LW8)
-    - upgraded to opencv 2.4.11
-    - fixed issue with opencv_ffmpeg ddl file caused by changing opencv version.
+* [9.3 portable](https://drive.google.com/file/d/0Bzto98BxsCUkZVNPLUhxTkNiLXM/view?usp=sharing)
+    - square shaped objects outlines as squares
