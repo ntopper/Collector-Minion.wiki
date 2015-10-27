@@ -11,7 +11,7 @@
 * [9.4 portable](https://drive.google.com/file/d/0Bzto98BxsCUkU3FGSzNaZEJPRGs/view?usp=sharing)
     - You can now make square-shaped objects
     - new icon
-    - ![](http://i.imgur.com/xRNqEEE.webm)   
+    - ![](https://33.media.tumblr.com/03b178f13b682c47aba23e2a9abeee99/tumblr_mezqsqqyfL1rmh3jgo1_500.gif)   
    
 ###Minion
 * [9.3 portable](https://drive.google.com/file/d/0Bzto98BxsCUkZVNPLUhxTkNiLXM/view?usp=sharing)
