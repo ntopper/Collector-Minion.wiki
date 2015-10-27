@@ -11,7 +11,8 @@
 * [9.4 portable](https://drive.google.com/file/d/0Bzto98BxsCUkU3FGSzNaZEJPRGs/view?usp=sharing)
     - You can now make square-shaped objects
     - new icon
-    - ![](http://i.imgur.com/xRNqEEE.webm)
+    - ![](http://i.imgur.com/xRNqEEE.webm)   
+   
 ###Minion
 * [9.3 portable](https://drive.google.com/file/d/0Bzto98BxsCUkZVNPLUhxTkNiLXM/view?usp=sharing)
     - square shaped objects outlines as squares
