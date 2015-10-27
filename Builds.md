@@ -16,3 +16,4 @@
 ###Minion
 * [9.3 portable](https://drive.google.com/file/d/0Bzto98BxsCUkZVNPLUhxTkNiLXM/view?usp=sharing)
     - square shaped objects outlines as squares
+    - new icon
